@@ -1,0 +1,16 @@
+# ambiente virtual
+.venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+
+# dados (evita subir csv grande)
+data/raw/*.csv
+data/processed/*.csv
+
+# VS Code
+.vscode/
